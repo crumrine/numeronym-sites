@@ -18,7 +18,7 @@ const siblings = sites.filter((s) => s.name !== site);
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-badge">
-      Built entirely by <a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a>
+      {site === 'h11n' ? 'Originally built with' : 'Built entirely by'} <a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a>
     </div>
 
     <div class="footer-sisters">
